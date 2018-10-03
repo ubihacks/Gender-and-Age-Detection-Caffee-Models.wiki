@@ -11,8 +11,13 @@ The demo you will be running in a second will take a live video stream from the 
 ![](https://gitcdn.xyz/cdn/Tony607/blog_statics/master/images/face/pipeline.png)
 
 
-## Requirements
+## Dependencies
 
 * opencv
 * numpy
 * imutils
+
+## A few example of input/output:
+
+
+## References

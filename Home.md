@@ -9,7 +9,6 @@ The demo you will be running in a second will take a live video stream from the 
 > Let's have an overview of how it works in general.
 
 ![](https://gitcdn.xyz/cdn/Tony607/blog_statics/master/images/face/pipeline.png)
-![](https://drive.google.com/open?id=1HiHaMYfiHxh_SBCGlEQnAqI8IFMtdLrg)
 
 ## Dependencies
 
